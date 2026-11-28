@@ -37,11 +37,8 @@ To develop a simple and low-cost rain detection system that can identify rainfal
 ## 👨‍💻 Project Information
 **Project:** Rain Detector Module  
 **Domain:** Electronics and Communication Engineering (ECE)  
-**Platform:** Arduino (if used)  
-**Author:** Jai Soorya S
-
-## 📷 Project Images
-Add your project photographs and circuit diagram here.
+**Platform:** Arduino  
+**Author:** JaiSoorya S
 
 ## 📜 License
 This project is available for educational purposes.
